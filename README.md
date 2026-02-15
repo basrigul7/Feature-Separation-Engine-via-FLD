@@ -1,7 +1,5 @@
 # Linear Discriminant Analysis & Fisher’s Projection Suite
 
-NOTE: Use maini branch
-
 
 This project explores high-dimensional data classification through **Fisher's Linear Discriminant (FLD)**. It focuses on finding the optimal projection vectors to maximize class separability and compares the efficiency of 1D linear projections against 2D feature space representations.
 
